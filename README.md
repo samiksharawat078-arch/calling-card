@@ -2,11 +2,12 @@
 
 A one-page personal profile in semantic HTML and plain CSS: about, skills, projects and contact, easy to read on a phone and easy to use with a keyboard.
 
-**Built for:** Workora Web Development, Task 1 (Personal Profile Page in HTML and CSS)
+Built for: Workora Web Development, Task 1 (Personal Profile Page in HTML and CSS)
 
-**See it live:** PASTE YOUR LIV
+**See it live:** https://samiksharawat078-arch.github.io/calling-card/
 
-![Calling Card in a browser](screenshot.png)
+
+![Calling Card in a browser](images.png)
 
 ## What it does
 
@@ -27,9 +28,9 @@ You need Node.js 20 or newer for the small web server and the checks. There is n
 
 ## How I checked it
 
-- `node check.mjs` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- `node check.mjs` passed all 28 checks.
+- I checked the page at 360px wide and used Tab to test keyboard navigation and visible focus.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned to structure a page with semantic HTML and style it using CSS variables, Flexbox, and Grid. I had to check carefully that the layout stayed readable on a phone and usable with a keyboard. Next, I want to improve the design and build more interactive projects.
