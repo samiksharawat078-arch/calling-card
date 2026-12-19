@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <title>A drawn portrait standing in for a photo</title>
+  <rect width="160" height="160" fill="#e3f2ef"/>
+  <circle cx="128" cy="34" r="18" fill="#c7e6e0"/>
+  <path d="M20 160c4-34 28-52 60-52s56 18 60 52z" fill="#2f855a"/>
+  <path d="M66 98h28v18c0 8-28 8-28 0z" fill="#c68863"/>
+  <path d="M44 70c0-26 16-42 36-42s36 16 36 42c0 10-2 22-6 30H50c-4-8-6-20-6-30z" fill="#2d2a32"/>
+  <ellipse cx="80" cy="72" rx="25" ry="29" fill="#d39a74"/>
+  <path d="M55 64c6-16 18-24 34-22 8 1 14 6 16 14-12-2-30-2-50 8z" fill="#2d2a32"/>
+  <circle cx="71" cy="74" r="2.6" fill="#2d2a32"/>
+  <circle cx="90" cy="74" r="2.6" fill="#2d2a32"/>
+  <path d="M72 86c5 5 12 5 17 0" stroke="#7a3f2c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

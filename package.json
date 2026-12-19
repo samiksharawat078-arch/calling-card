@@ -1,0 +1,11 @@
+{
+  "name": "calling-card",
+  "version": "1.0.0",
+  "description": "A one-page personal profile in semantic HTML and plain CSS: about, skills, projects and contact, easy to read on a phone and easy to use with a keyboard.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node check.mjs"
+  }
+}
